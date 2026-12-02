@@ -1,0 +1,42 @@
+# Python and local tools
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+.venv/
+.tools/
+
+# Editors and operating systems
+.DS_Store
+.idea/
+.vscode/
+
+# Secrets and machine-local connection settings
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+*.key
+*.pem
+*.p12
+*.pfx
+authorized_keys
+id_ecdsa*
+id_ed25519*
+id_rsa*
+known_hosts
+
+# Roulette campaign data (may contain host, path, hash, or lease details)
+*.sqlite3*
+*.db*
+*.ssh-cache/
+*.jsonl
+job.json
+info.md
+goals/
+reports/
+research/
+ranking/candidates*.json
+ranking/ranked*.json
+ranking/*.log

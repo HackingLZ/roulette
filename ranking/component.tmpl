@@ -1,0 +1,13 @@
+Component ID: {{ .id }}
+Name: {{ .name }}
+Family: {{ .family }}
+Grouping: {{ .origin }}
+Catalog research hypotheses (not verified findings): {{ .description }}
+Suggested focus tags: {{ .focus }}
+Evidence limits: {{ .evidence_level }}
+Distinct recorded artifacts: {{ .observed_artifact_count }}
+Up to three recent artifact samples, with up to two observed locations each:
+{{ range .artifact_samples }}
+Architecture: {{ .machine }}; size: {{ .size }} bytes; recorded locations: {{ .location_count }}
+{{ range .locations }}Path: {{ .path }}; host/image build label: {{ .build }}
+{{ end }}{{ end }}
